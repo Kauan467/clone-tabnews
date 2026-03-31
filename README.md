@@ -1,2 +1,2 @@
 # clone-tabnews
-Projeto para aprender a construir algo do zero.
+Projeto para reconstruir o tabnews
